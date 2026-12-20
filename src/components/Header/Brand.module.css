@@ -1,0 +1,38 @@
+.brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: space-between;
+  width: 100%;
+  height: 49px;
+}
+
+.name {
+  font-family: var(--type-brand-font);
+  font-weight: var(--type-brand-weight);
+  font-size: var(--type-brand-size);
+  line-height: var(--type-brand-line);
+}
+
+.meta {
+  font-family: var(--type-meta-font);
+  font-weight: var(--type-meta-weight);
+  font-size: var(--type-meta-size);
+  line-height: var(--type-meta-line);
+}
+
+@media (min-width: 1024px) {
+  .brand::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 6.5px;
+    height: 36px;
+    width: 4px;
+    background: var(--color-primary);
+  }
+
+  .brand {
+    padding-left: 14px;
+  }
+}
