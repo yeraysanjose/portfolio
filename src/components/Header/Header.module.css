@@ -9,7 +9,47 @@
 .container {
   display: flex;
   height: 100%;
-	width: 100%;
+  width: 100%;
   align-items: center;
   justify-content: space-between;
+}
+
+.brandContainer {
+  position: relative;
+}
+
+.menuContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: var(--menu-section-gap);
+  padding: 24px 24px 0;
+  position: absolute;
+  top: var(--header-height);
+  left: -100%;
+  height: calc(100vh - var(--header-height));
+  width: 100%;
+  z-index: 50;
+  transition: all var(--transition-state);
+}
+
+.menuOpen {
+  left: 0;
+}
+
+@media (min-width: 1024px) {
+  .menuContainer {
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 38px;
+    padding: 0;
+    position: static;
+    width: auto;
+    height: auto;
+  }
+
+  .menuButton {
+    display: none;
+  }
 }

@@ -1,17 +1,35 @@
+"use client";
+
+import { useState } from "react";
+
 import Brand from "@/components/Header/Brand";
+import NavLinks from "@/components/Header/NavLinks";
+import MenuButton from "@/components/Header/MenuButton";
 import Container from "@/components/Container/Container";
 
 import styles from "./Header.module.css";
 
 const Header = () => {
+  const [isOpen, setIsOpen] = useState<boolean>(false);
+
   return (
-    <div className={styles.header}>
+    <header className={styles.header}>
       <Container className={styles.container}>
-				<div style={{ position: "relative" }}>
-        	<Brand />
-				</div>
+        <div className={styles.brandContainer}>
+          <Brand />
+        </div>
+
+        <div className={styles.menuButton}>
+        <MenuButton isOpen={isOpen} onClick={() => setIsOpen(!isOpen)} />
+        </div>
+
+        <div className={`${styles.menuContainer} ${isOpen && styles.menuOpen}`}>
+          <NavLinks />
+          <p>Ajustes</p>
+          Svg
+        </div>
       </Container>
-    </div>
+    </header>
   );
 };
 

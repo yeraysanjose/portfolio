@@ -1,0 +1,20 @@
+.menuButton {
+  width: 44px;
+  height: 44px;
+  border: none;
+  border-radius: 5px;
+}
+
+.menuClose {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+
+.menuOpen {
+  background-color: var(--color-secondary);
+  color: var(--color-text);
+}
+
+.menuButton > svg {
+  margin: auto;
+}
