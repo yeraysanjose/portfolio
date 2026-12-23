@@ -23,7 +23,7 @@
     font-weight: var(--type-nav-weight);
     font-size: var(--type-nav-size);
     line-height: var(--type-nav-line);
-		color: var(--color-secondary);
+    color: var(--color-text-muted);
   }
 
   .navLink > svg {
