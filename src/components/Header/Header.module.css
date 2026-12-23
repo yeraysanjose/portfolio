@@ -49,6 +49,7 @@
   .menuContainer {
     flex-direction: row;
     justify-content: space-between;
+    align-items: center;
     gap: 38px;
     padding: 0;
     position: static;
