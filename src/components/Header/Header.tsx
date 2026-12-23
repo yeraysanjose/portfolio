@@ -5,6 +5,7 @@ import { useState } from "react";
 import Brand from "@/components/Header/Brand";
 import NavLinks from "@/components/Header/NavLinks";
 import MenuButton from "@/components/Header/MenuButton";
+import HeaderSettings from "@/components/Header/HeaderSettings";
 import Container from "@/components/Container/Container";
 
 import styles from "./Header.module.css";
@@ -25,7 +26,7 @@ const Header = () => {
 
         <div className={`${styles.menuContainer} ${isOpen && styles.menuOpen}`}>
           <NavLinks />
-          <p>Ajustes</p>
+          <HeaderSettings />
           Svg
         </div>
       </Container>
