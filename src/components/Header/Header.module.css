@@ -53,6 +53,7 @@
     justify-content: space-between;
     align-items: center;
     gap: 38px;
+    background-color: transparent;
     padding: 0;
     position: static;
     width: auto;

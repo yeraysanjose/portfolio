@@ -7,6 +7,13 @@ import { jetBrainsMono, spaceGrotesk } from "@/lib/fonts";
 
 import "../globals.css";
 
+const themeScript = `(() => {
+  let theme;
+  try { theme = localStorage.getItem("theme"); } catch {}
+  theme ||= matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+  document.documentElement.dataset.theme = theme;
+})()`;
+
 export const metadata: Metadata = {
   title: "Yeray San José Aguado - Portfolio",
   description:
@@ -29,7 +36,11 @@ export default async function RootLayout({
     <html
       lang={locale}
       className={`${spaceGrotesk.variable} ${jetBrainsMono.variable}`}
+      suppressHydrationWarning
     >
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
+      </head>
       <body>{children}</body>
     </html>
   );
