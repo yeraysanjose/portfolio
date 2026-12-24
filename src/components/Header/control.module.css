@@ -24,7 +24,8 @@
   cursor: pointer;
 }
 
-.selected {
+.selected,
+.control[aria-pressed="true"] {
   background-color: var(--color-secondary);
   color: var(--color-text);
   font-weight: var(--type-control-weight-selected);
