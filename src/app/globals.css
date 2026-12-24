@@ -182,6 +182,10 @@
   margin: 0;
 }
 
+html {
+  scroll-padding-top: var(--header-height);
+}
+
 body {
   background: var(--color-bg);
   color: var(--color-text);
@@ -202,6 +206,7 @@ input {
 
 a {
   color: inherit;
+  text-decoration: none;
 }
 
 /* 3. ACCESIBILIDAD */
@@ -214,5 +219,11 @@ a {
   * {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
   }
 }

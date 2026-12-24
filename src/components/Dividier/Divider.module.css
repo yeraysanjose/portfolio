@@ -1,0 +1,15 @@
+.vertical,
+.horizontal {
+  flex-shrink: 0;
+  background-color: var(--color-border);
+}
+
+.horizontal {
+  width: var(--divider-size);
+  height: var(--border-width);
+}
+
+.vertical {
+  width: var(--border-width);
+  height: var(--divider-size);
+}

@@ -1,0 +1,17 @@
+.navContainer {
+  width: 100%;
+}
+
+.navList {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (min-width: 1024px) {
+  .navList {
+    flex-direction: row;
+    gap: var(--button-gap);
+  }
+}
