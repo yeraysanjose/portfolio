@@ -7,11 +7,12 @@ import styles from "./NavLink.module.css";
 interface NavLinkProps {
   slug: string;
   text: string;
+  onClick: () => void;
 }
 
-const NavLink = ({ slug, text }: NavLinkProps) => {
+const NavLink = ({ slug, text, onClick }: NavLinkProps) => {
   return (
-    <Link className={styles.navLink} href={`#${slug}`}>
+    <Link className={styles.navLink} href={`#${slug}`} onClick={onClick}>
       <span>{text}</span>
       <ArrowRight aria-hidden="true" />
     </Link>

@@ -25,7 +25,7 @@ const Header = () => {
         </div>
 
         <div className={`${styles.menuContainer} ${isOpen && styles.menuOpen}`}>
-          <NavLinks />
+          <NavLinks onNavigate={() => setIsOpen(false)} />
           <HeaderSettings />
           <svg
             className={styles.decoration}

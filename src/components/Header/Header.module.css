@@ -4,6 +4,7 @@
   z-index: 100;
   height: var(--header-height);
   border-bottom: 1px solid var(--color-border);
+  background-color: var(--color-bg);
 }
 
 .container {
@@ -23,6 +24,7 @@
   flex-direction: column;
   justify-content: flex-start;
   align-items: flex-start;
+  background-color: var(--color-bg);
   gap: var(--menu-section-gap);
   padding: 24px 24px 0;
   position: absolute;
